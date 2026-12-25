@@ -1,0 +1,20 @@
+{
+  "schema": 2,
+  "product": "dshw",
+  "channel": "stable",
+  "keyId": "dshw-release-2026-01",
+  "latest": {
+    "version": "v1.4.0-dsh-0.3.0-rc.5",
+    "dshVersion": "0.3.0-rc.5",
+    "url": "https://github.com/buildironman/ds-works/releases/download/v1.4.0-dsh-0.3.0-rc.5/dsworks-v1.4.0-dsh-0.3.0-rc.5.zip",
+    "sha256": "1c775011f11e64713a06e5ebfb7cb90b4960429d9f30533a5bac6db46c7097fd",
+    "size": 249513,
+    "platforms": [
+      "linux-x64",
+      "linux-arm64"
+    ],
+    "minCurrentVersion": "v1.2.1-dsh-0.3.0-rc.4",
+    "publishedAt": "2026-12-25T09:42:44.107Z",
+    "releaseNotesUrl": "https://github.com/buildironman/ds-works/releases/tag/v1.4.0-dsh-0.3.0-rc.5"
+  }
+}
