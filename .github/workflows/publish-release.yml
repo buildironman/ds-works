@@ -32,6 +32,6 @@ jobs:
           mapfile -d '' assets < <(find "$dir" -maxdepth 1 -type f -print0 | sort -z)
           test "${#assets[@]}" -gt 0
           gh release create "$tag" "${assets[@]}" \
-            --title "DSHW $tag" \
+            --title "DSWorks $tag" \
             --notes-file "$dir/RELEASE_NOTES.md" \
             --latest
